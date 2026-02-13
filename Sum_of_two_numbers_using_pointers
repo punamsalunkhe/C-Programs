@@ -1,0 +1,25 @@
+//Sum of two numbers using pointers.
+#include <stdio.h>
+
+int main() {
+    
+    int a,b,sum;
+    printf("Enter two numbers:\n");
+    scanf("%d %d",&a,&b);
+    int *ptr1=&a;
+    int *ptr2=&b;
+    printf("Number1:%d\n",*ptr1);
+    printf("Number2:%d\n",*ptr2);
+    sum=*ptr1+*ptr2;
+    printf("Sum:%d\n",sum);
+
+    return 0;
+}
+
+Output:-
+Enter two numbers:
+5
+5
+Number1:5
+Number2:5
+Sum:10
